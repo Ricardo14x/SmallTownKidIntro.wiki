@@ -32,7 +32,7 @@
 ---
 
 ## Gallery
-* [[Gallery / Photos & Highlights]]
+* [[Photos & Highlights]]
 
 ---
 
