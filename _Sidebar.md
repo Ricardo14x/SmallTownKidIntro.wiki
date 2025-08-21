@@ -26,7 +26,7 @@
 ---
 
 ## Non-academics & Volunteering
-* [[Co-Curricular Activities]]
+* [[Co-Curricular Activities & Leadership]]
 * [[Volunteering Experiences]]
 
 ---
