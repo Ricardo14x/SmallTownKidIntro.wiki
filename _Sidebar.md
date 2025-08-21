@@ -31,5 +31,10 @@
 
 ---
 
+## Gallery
+* [[Gallery / Photos & Highlights]]
+
+---
+
 ## Skills, Certificates & Awards
 * [[Skills, Certificates & Awards]]
