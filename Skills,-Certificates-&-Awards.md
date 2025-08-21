@@ -33,7 +33,7 @@
 
 ## Awards
 * MSC Maritime Digital Challenge 2022 – Second Runner Up (PSA Singapore), (2022)  
-* Hwa Chong Diploma (Hwa Chong Institution), (2019)  
+* Hwa Chong Diploma with Distinction (Hwa Chong Institution), (2019)  
 * Singapore Mathematical Olympiad (Open Section) – Gold Award (Singapore Mathematical Society), (2018)  
 * Singapore Mathematical Olympiad (Open Section) – Silver Award (Singapore Mathematical Society), (2015–2017)  
 * SCCCI Academic Excellence Award (Singapore Chinese Chamber of Commerce & Industry), (2016 & 2017)  
