@@ -1,8 +1,8 @@
 # My Portfolio
 
 ## Working Experiences
-* [[Tencent Singapore]]
-* [[Anta Southeast Asia]]
+* [[Tencent]]
+* [[Anta Group]]
 * [[United Nations Habitat]]
 * [[United Nations ESCAP]]
 * [[Fonterra]]
@@ -10,26 +10,26 @@
 ---
 
 ## Education
-* ### Master
-  * [[NUS MSc in Statistics]]
-* ### Bachelor
-  * [[NUS BSc in Data Science & Analytics]]
-* ### Junior College & Before
-  * [[Hwa Chong Institution]]
-  * [[Zhenhai Middle School]]
+* [[Masters]]
+* [[Bachelors]]
+* [[Junior College & Before]]
 
 ---
 
-## Volunteering
-* [[1]]
-* [[2]]
-
+## Key Projects
+* [[Project 1]]
+* [[Project 2]]
+* [[Project 3]]
+* [[Project 3]]
+* [[Project 3]]
 
 ---
 
-## CCAs
-* ### Bachelor
-* [[JC ExCo]]
-* [[King Edward Vii Hall Chinese Drama]]
-* ### Junior College & Before
-* [[N]]
+## Non-academics & Volunteering
+* [[Co-Curricular Activities]]
+* [[Volunteering Experiences]]
+
+---
+
+## Awards, Skills & Certificates
+* [[Awards, Skills & Certificates]]
