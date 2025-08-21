@@ -31,5 +31,5 @@
 
 ---
 
-## Awards, Skills & Certificates
-* [[Awards, Skills & Certificates]]
+## Skills, Certificates & Awards
+* [[Skills, Certificates & Awards]]
